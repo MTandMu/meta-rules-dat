@@ -1,8 +1,0 @@
-{
-  "version": 2,
-  "rules": [
-    {
-      "ip_cidr": "2a09:e1c1:efc0::/44"
-    }
-  ]
-}
